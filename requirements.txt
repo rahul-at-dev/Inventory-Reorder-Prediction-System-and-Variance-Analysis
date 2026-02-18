@@ -1,0 +1,6 @@
+# Inventory Reorder Prediction System - Requirements
+# Python 3.8+ required
+
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.18.0
